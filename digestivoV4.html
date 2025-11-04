@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enciclopedia Semiológica: Digestivo (Definitiva)</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            background-color: #f8f9fa;
+            color: #212529;
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 20px;
+        }
+        h1 {
+            color: #0056b3;
+            border-bottom: 2px solid #0056b3;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #007bff;
+        }
+        h3, h4 {
+            color: #343a40;
+        }
+        /* Estilo para las secciones principales colapsables */
+        details.seccion {
+            background: #ffffff;
+            border: 1px solid #dee2e6;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+        details.seccion > summary {
+            font-size: 1.5rem;
+            font-weight: 600;
+            padding: 15px 20px;
+            cursor: pointer;
+            list-style: none; /* Oculta el marcador por defecto */
+            background-color: #f1f3f5;
+            border-bottom: 1px solid #dee2e6;
+            border-radius: 8px 8px 0 0;
+        }
+        details.seccion > summary::-webkit-details-marker {
+            display: none; /* Oculta marcador en Chrome/Safari */
+        }
+        details.seccion[open] > summary {
+            background-color: #e9ecef;
+            border-radius: 8px 8px 0 0;
+        }
+        .contenido-seccion {
+            padding: 20px;
+        }
+        
+        /* Estilo para las sub-secciones colapsables */
+        details.sub-seccion {
+            background: #fdfdfd;
+            border: 1px solid #e9ecef;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+        details.sub-seccion > summary {
+            font-size: 1.1rem;
+            font-weight: bold;
+            padding: 10px 15px;
+            cursor: pointer;
+            list-style-position: inside;
+            background-color: #f8f9fa;
+        }
+        details.sub-seccion[open] > summary {
+            background-color: #f1f3f5;
+        }
+        .contenido-sub-seccion {
+            padding: 15px 15px 15px 40px; /* Indentación para el contenido */
+        }
+
+        /* Estilos para Tablas */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            margin-bottom: 15px;
+        }
+        th, td {
+            border: 1px solid #ced4da;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #e9ecef;
+            font-weight: 600;
+        }
+        tbody tr:nth-child(odd) {
+            background-color: #f8f9fa;
+        }
+        
+        /* Estilos para elementos especiales */
+        .perla-clinica {
+            background-color: #fff3cd;
+            border-left: 5px solid #ffeeba;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 4px;
+        }
+        .analogia {
+            background-color: #e6f7ff;
+            border-left: 5px solid #b3e0ff;
+            padding: 15px;
+            margin-top: 20px;
+            border-radius: 4px;
+        }
+        #indice {
+            background: #fff;
+            padding: 15px 25px;
+            border-radius: 8px;
+            border: 1px solid #dee2e6;
+            margin-bottom: 25px;
+        }
+        #indice ul {
+            padding-left: 20px;
+        }
+        #indice li {
+            margin-bottom: 8px;
+        }
+        a {
+            color: #0056b3;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Enciclopedia Semiológica del Aparato Digestivo (V. Definitiva)</h1>
+    <p><strong>ATENCIÓN: CATEDRÁTICO DE SEMIOLOGÍA MÉDICA. INFORME EXHAUSTIVO</strong><br>
+    La presente Enciclopedia Semiológica (Versión Definitiva) del Capítulo del Aparato Digestivo integra la base clínica esencial (semiotecnia, signos cardinales) con la máxima profundidad enciclopédica, basándose exclusivamente en la información contenida en las fuentes proporcionadas (Guía U, Argente y Goic).</p>
+
+    <nav id="indice">
+        <h2>Índice Rápido</h2>
+        <ul>
+            <li><a href="#seccion1">I. Definiciones Clave y Conceptos Fundamentales</a></li>
+            <li><a href="#seccion2">II. Técnicas de Exploración (Semiotecnia Minuciosa)</a></li>
+            <li><a href="#seccion3">III. Signos y Síntomas Cardinales: Correlación Clínica</a></li>
+            <li><a href="#seccion4">IV. Perlas Clínicas y Razonamiento Fisiopatológico</a></li>
+            <li><a href="#seccion5">V. Síndromes y Patologías Principales (Desarrollo Extenso)</a></li>
+        </ul>
+    </nav>
+
+    <details class="seccion" id="seccion1">
+        <summary>I. Definiciones Clave y Conceptos Fundamentales</summary>
+        <div class="contenido-seccion">
+            <table>
+                <tbody>
+                    <tr><td><strong>Disfagia:</strong></td><td>Dificultad inmediata para trasladar el bolo alimenticio de la boca al estómago.</td></tr>
+                    <tr><td><strong>Odinofagia:</strong></td><td>Dolor que se produce durante la deglución.</td></tr>
+                    <tr><td><strong>Dispepsia:</strong></td><td>Dolor o malestar, crónico o recurrente (> 1 mes), localizado en el abdomen superior y a menudo relacionado con la ingesta. Incluye saciedad precoz, distensión, eructos, acidez, ardor y náuseas.</td></tr>
+                    <tr><td><strong>Náuseas:</strong></td><td>Sensación desagradable de deseo inminente de vomitar.</td></tr>
+                    <tr><td><strong>Vómito (Emesis):</strong></td><td>Expulsión forzada y enérgica del contenido gástrico por la boca.</td></tr>
+                    <tr><td><strong>Hematemesis:</strong></td><td>Vómito de sangre.</td></tr>
+                    <tr><td><strong>Diarrea:</strong></td><td>Presencia de tres o más deposiciones líquidas en 24 horas. (Objetiva: > 200 g/día).</td></tr>
+                    <tr><td><strong>Constipación (Estreñimiento):</strong></td><td>Impresión subjetiva de alteraciones en la función intestinal (disminución de frecuencia, esfuerzo desmedido).</td></tr>
+                    <tr><td><strong>Disentería:</strong></td><td>Deposición mucosanguinolenta.</td></tr>
+                    <tr><td><strong>Lientería:</strong></td><td>Diarrea en la que se pueden reconocer alimentos no digeridos a simple vista.</td></tr>
+                    <tr><td><strong>Melena:</strong></td><td>Deposición de aspecto negro, alquitranado (como petróleo), por HDA.</td></tr>
+                    <tr><td><strong>Acolia:</strong></td><td>Deposición color masilla o blanca, por disminución de urobilinógeno fecal (síndrome colédociano).</td></tr>
+                    <tr><td><strong>Ascitis:</strong></td><td>Acumulación anormal de líquido en la cavidad peritoneal.</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </details>
+
+    <details class="seccion" id="seccion2" open>
+        <summary>II. Técnicas de Exploración (Semiotecnia Minuciosa)</summary>
+        <div class="contenido-seccion">
+            <p>Paciente en decúbito supino, relajado, rodillas flexionadas. Secuencia: <strong>Inspección, Auscultación, Percusión y Palpación</strong>.</p>
+            
+            <details class="sub-seccion">
+                <summary>A. Inspección</summary>
+                <div class="contenido-sub-seccion">
+                    <ul>
+                        <li><strong>Actitud y Posición:</strong> Inquieto (cólico) vs. Inmóvil (peritonitis).</li>
+                        <li><strong>Configuración:</strong> Globoso, excavado, en batracio (ascitis). Buscar diastasis de los rectos.</li>
+                        <li><strong>Piel:</strong> Cicatrices (hernias/eventraciones), exantemas, telangiectasias, ictericia.</li>
+                        <li><strong>Movimientos:</strong> Latidos (aórticos), ondas peristálticas visibles (sugiere obstrucción/íleo).</li>
+                        <li><strong>Signos de Hemorragia Retroperitoneal:</strong>
+                            <ul>
+                                <li><strong>Signo de Halsted-Cullen:</strong> Equimosis periumbilical.</li>
+                                <li><strong>Signo de Grey Turner:</strong> Equimosis en los flancos.</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </details>
+
+            <details class="sub-seccion">
+                <summary>B. Auscultación</summary>
+                <div class="contenido-sub-seccion">
+                    <p>Se realiza antes de percusión/palpación para no alterar los RHA.</p>
+                    <h4>Ruidos Hidroaéreos (RHA):</h4>
+                    <ul>
+                        <li><strong>Silencio Abdominal:</strong> Ausencia de RHA, sugestivo de íleo paralítico o peritonitis generalizada.</li>
+                        <li><strong>Ruidos de Lucha:</strong> RHA aumentados (timbre metálico), característico de obstrucción mecánica.</li>
+                    </ul>
+                    <p><strong>Soplos y Frotes:</strong> Auscultar soplos arteriales (aorta, renales) y frotes (perihepatitis, periesplenitis).</p>
+                </div>
+            </details>
+
+            <details class="sub-seccion">
+                <summary>C. Percusión</summary>
+                <div class="contenido-sub-seccion">
+                    <ul>
+                        <li><strong>Generalidades:</strong> Abdomen normalmente timpánico.</li>
+                        <li><strong>Neumoperitoneo:</strong> Desaparición de la matidez hepática (<strong>Signo de Jobert</strong>), sugiere perforación de víscera hueca.</li>
+                        <li><strong>Detección de Ascitis:</strong>
+                            <ul>
+                                <li><strong>Matidez Desplazable:</strong> El área de matidez se desplaza con el cambio de decúbito.</li>
+                                <li><strong>Onda Ascítica (Signo de la Ola):</strong> Percepción de onda líquida al percutir un flanco.</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </details>
+
+            <details class="sub-seccion">
+                <summary>D. Palpación (Superficial y Profunda)</summary>
+                <div class="contenido-sub-seccion">
+                    <h4>1. Palpación Superficial y Peritoneal:</h4>
+                    <ul>
+                        <li><strong>Maniobra de la Mano de Escultor de Merlo:</strong> Evaluación de pared, sensibilidad, trofismo, temperatura.</li>
+                        <li><strong>Tensión Abdominal:</strong> Rigidez máxima e involuntaria es el <strong>Abdomen en Tabla</strong> (peritonitis avanzada).</li>
+                        <li><strong>Signo del Rebote (Blumberg):</strong> Dolor agudo al descomprimir. Si es generalizado (<strong>Signo de Guéneau de Mussy</strong>), sugiere peritonitis generalizada.</li>
+                    </ul>
+                    <h4>2. Palpación Profunda de Órganos y Vísceras:</h4>
+                    <ul>
+                        <li><strong>Hígado (Hepatomegalia):</strong> Palpar borde, forma, superficie. Maniobra de la Mano en Cuchara (<strong>Enganche de Mathieu</strong>) o monomanual de Gilbert. Hígado doloroso sugiere hepatitis aguda o IC.</li>
+                        <li><strong>Vesícula Biliar:</strong>
+                            <ul>
+                                <li><strong>Signo de Murphy:</strong> Detención abrupta de la inspiración al palpar HCD (Colecistitis aguda).</li>
+                            </ul>
+                        </li>
+                        <li><strong>Bazo (Esplenomegalia):</strong> Palpar con paciente en posición de Schuster.</li>
+                        <li><strong>Bazuqueo Gástrico (Sucusión):</strong> Positivo en ayunas, sugiere obstrucción pilórica.</li>
+                        <li><strong>Puntos Dolorosos:</strong> Punto de McBurney (apendicitis).</li>
+                    </ul>
+                </div>
+            </details>
+        </div>
+    </details>
+
+    <details class="seccion" id="seccion3">
+        <summary>III. Signos y Síntomas Cardinales: Correlación Clínica</summary>
+        <div class="contenido-seccion">
+
+            <details class="sub-seccion">
+                <summary>1. Disfagia y Odinofagia (Trastornos de la Deglución)</summary>
+                <div class="contenido-sub-seccion">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Tipo de Disfagia</th>
+                                <th>Características Semiológicas</th>
+                                <th>Etiología y DxD (Razonamiento Fisiopatológico)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Orofaríngea (Alta)</strong></td>
+                                <td>Dificultad al inicio. Afecta líquidos, asociado a tos y regurgitación nasal.</td>
+                                <td>Neuromusculares (ACV, Parkinson, Esclerosis Sistémica), Divertículo de Zenker.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Esofágica (Baja)</strong></td>
+                                <td>Sensación de detención retroesternal.</td>
+                                <td><strong>Obstructivas/Mecánicas:</strong> Progresiva (sólidos a líquidos): Cáncer esofágico, estenosis péptica.<br>
+                                <strong>Motoras/Funcionales:</strong> Intermitente/Ilógica: Acalasia, espasmo difuso.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </details>
+
+            <details class="sub-seccion">
+                <summary>2. Dispepsia y Dolor Abdominal</summary>
+                <div class="contenido-sub-seccion">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Síntoma/Signo</th>
+                                <th>DxD Fisiopatológico</th>
+                                <th>Etiología/DxD Clave (Fisiopatología)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Dispepsia Orgánica</strong></td>
+                                <td>Presencia de síntomas de alarma (edad > 55, pérdida de peso, anemia).</td>
+                                <td>Cáncer Gástrico, Úlcera Péptica (pirosis, ritmicidad).</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Intolerancia a Colecistocinéticos</strong></td>
+                                <td>Dolor abdominal tras ingesta de grasas, yema de huevo, chocolate.</td>
+                                <td>Patología Vesicular (Cólico biliar, colecistitis crónica).</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Angina Abdominal</strong></td>
+                                <td>Dolor epigástrico posprandial.</td>
+                                <td>Isquemia de la pared intestinal (obstrucción mesentérica).</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Dolor en Fosa Ilíaca D.</strong></td>
+                                <td>Dolor visceral/somático en FID.</td>
+                                <td>Apendicitis (Blumberg, Psoas +), Enfermedad de Crohn.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </details>
+
+            <details class="sub-seccion">
+                <summary>3. Náuseas y Vómitos</summary>
+                <div class="contenido-sub-seccion">
+                    <ul>
+                        <li><strong>Vómito que Alivia el Dolor:</strong> Sugiere origen alto (Úlcera Péptica).</li>
+                        <li><strong>Vómito que NO Alivia el Dolor:</strong> Característico de Pancreatitis Aguda.</li>
+                        <li><strong>Vómito en Chorro:</strong> Sugiere Hipertensión Endocraneana.</li>
+                        <li><strong>Vómito Fecaloide:</strong> Obstrucción intestinal baja.</li>
+                    </ul>
+                </div>
+            </details>
+
+            <details class="sub-seccion">
+                <summary>4. Hemorragia Digestiva (HD)</summary>
+                <div class="contenido-sub-seccion">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Manifestación</th>
+                                <th>Tipo de Sangrado</th>
+                                <th>Etiología y DxD (Razonamiento Semiológico)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Hematemesis</strong></td>
+                                <td>HDA (Sangre fresca o en borra de café).</td>
+                                <td>Úlcera Péptica, Várices Esofágicas (buscar estigmas de cirrosis), Mallory-Weiss (vómitos repetitivos).</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Melena</strong></td>
+                                <td>HDA (Sangre digerida).</td>
+                                <td>HDA, o ingesta de Hierro o Bismuto (DxD).</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Rectorragia Pura</strong></td>
+                                <td>HDB (Sangre roja rutilante).</td>
+                                <td>Hemorroides o Fisura Anal (dolor anal al defecar heces duras).</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Hematoquecia</strong></td>
+                                <td>HDB.</td>
+                                <td>Diverticulosis, Neoplasias, o HDA masiva con tránsito rápido.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </details>
+
+            <details class="sub-seccion">
+                <summary>5. Ictericia (CRÍTICO)</summary>
+                <div class="contenido-sub-seccion">
+                    <p>Coloración amarillenta de piel y escleras.</p>
+                    <ul>
+                        <li><strong>Prehepática (Hemolítica):</strong> Bili no conjugada elevada. DxD: Tríada (Ictericia, Anemia, Esplenomegalia).</li>
+                        <li><strong>Posthepática (Obstructiva/Colestásica):</strong> Bili conjugada elevada. Presenta <strong>Coluria</strong> (orina oscura) y <strong>Acolia</strong> (heces pálidas). Asociado a prurito.</li>
+                        <li><strong>Signo de Courvoisier-Terrier:</strong> Vesícula palpable indolora con ictericia. Orienta a cáncer de cabeza de páncreas.</li>
+                    </ul>
+                </div>
+            </details>
+
+        </div>
+    </details>
+
+    <details class="seccion" id="seccion4">
+        <summary>IV. Perlas Clínicas y Razonamiento Fisiopatológico</summary>
+        <div class="contenido-seccion">
+            
+            <div class="perla-clinica">
+                <strong>Enfoque en Anamnesis:</strong> Es fundamental "agotar" cada síntoma indagando localización, intensidad, carácter, desencadenantes, y modificantes (ALICIA).
+            </div>
+            <div class="perla-clinica">
+                <strong>Ictericia Grave:</strong> La ictericia verdínica (tinte verdoso) se relaciona con colestasis de larga evolución.
+            </div>
+            <div class="perla-clinica">
+                <strong>Hígado Doloroso:</strong> Hepatomegalia dolorosa sugiere congestión (Insuficiencia Cardíaca) o inflamación (Hepatitis Aguda).
+            </div>
+            <div class="perla-clinica">
+                <strong>Cáncer Gástrico:</strong> Repugnancia por la carne/tabaco, pérdida de peso y dolor epigástrico continuo en mediana edad.
+            </div>
+            <div class="perla-clinica">
+                <strong>Peritonitis vs. Cólico:</strong> Dolor que obliga a la inmovilidad (peritoneal) vs. dolor que provoca inquietud (cólico visceral).
+            </div>
+            <div class="perla-clinica">
+                <strong>Patrones de Transaminasas (Hepatograma):</strong><br>
+                <ul>
+                    <li><strong>Patrón Citolítico (Lesión Hepatocelular):</strong> Aumento marcado de GOT y GPT (Hepatitis Viral/Isquémica).</li>
+                    <li><strong>Patrón Colestásico:</strong> Aumento de Fosfatasa Alcalina (FA) y GGT (Obstrucción Biliar).</li>
+                </ul>
+            </div>
+            <div class="perla-clinica">
+                <strong>Ascitis por HTP:</strong> Fisiopatología: elevación de presión hidrostática en capilar sinusoide. GASA (Gradiente Albúmina Suero-Ascitis) > 1.1 g/dL diferencia ascitis por HTP de otras causas.
+            </div>
+        </div>
+    </details>
+
+    <details class="seccion" id="seccion5">
+        <summary>V. Síndromes y Patologías Principales (Desarrollo Extenso)</summary>
+        <div class="contenido-seccion">
+
+            <details class="sub-seccion">
+                <summary>A. Síndrome Ulceroso y Gastritis</summary>
+                <div class="contenido-sub-seccion">
+                    <ul>
+                        <li><strong>Definición:</strong> Dolor epigástrico crónico con <strong>periodicidad</strong> y <strong>ritmicidad</strong> (dolor urente).</li>
+                        <li><strong>Fisiopatología/Etiología:</strong> Infección por H. pylori o uso de AINEs.</li>
+                        <li><strong>Complicaciones:</strong> HDA (más frecuente), Perforación, Obstrucción (Síndrome Pilórico).</li>
+                        <li><strong>Lab Clave:</strong> Investigación obligatoria de H. pylori (test de aliento, antígenos fecales).</li>
+                    </ul>
+                </div>
+            </details>
+
+            <details class="sub-seccion">
+                <summary>B. Síndrome Pilórico (Obstrucción/Retención Gástrica)</summary>
+                <div class="contenido-sub-seccion">
+                    <ul>
+                        <li><strong>Clínica:</strong> Vómitos de retención (alimentos de horas antes), saciedad precoz, pérdida de peso.</li>
+                        <li><strong>Semiología Cardinal:</strong> <strong>Bazuqueo Gástrico</strong> positivo en ayunas.</li>
+                        <li><strong>Etiología:</strong> Estenosis cicatrizal de úlcera o neoplasia.</li>
+                    </ul>
+                </div>
+            </details>
+
+            <details class="sub-seccion">
+                <summary>C. Íleo (Obstrucción Intestinal)</summary>
+                <div class="contenido-sub-seccion">
+                    <ul>
+                        <li><strong>Clínica:</strong> Dolor cólico, vómitos (fecaloide en baja), supresión de gases y heces.</li>
+                        <li><strong>DxD Semiológico:</strong> Íleo paralítico (ausencia de RHA) vs. Íleo mecánico (RHA aumentados, "lucha").</li>
+                        <li><strong>Imágenes Clave:</strong> Rx con niveles hidroaéreos e imagen en "pilas de monedas".</li>
+                    </ul>
+                </div>
+            </details>
+
+            <details class="sub-seccion">
+                <summary>D. Síndrome Diarreico Crónico y Malabsorción (CRÍTICO)</summary>
+                <div class="contenido-sub-seccion">
+                    <h4>1. Síndrome Diarreico</h4>
+                    <ul>
+                        <li><strong>Criterios de Causa Orgánica:</strong> La <strong>diarrea nocturna</strong> es un signo de organicidad. Otros: sangre, pérdida de peso, anemia, fiebre.</li>
+                        <li><strong>Clasificación Fisiopatológica:</strong> Osmótica (cesa con ayuno), Secretoria (persiste en ayuno), Exudativa (sangre, moco, pus).</li>
+                    </ul>
+                    <h4>2. Síndrome de Malabsorción</h4>
+                    <ul>
+                        <li><strong>Clínica:</strong> Diarrea crónica, <strong>Esteatorrea</strong> (heces voluminosas, claras, aceitosas, flotan), y manifestaciones carenciales (anemia, hemorragia por déficit Vit K).</li>
+                        <li><strong>Fases Afectadas (DxD):</strong>
+                            <ul>
+                                <li><strong>Luminal:</strong> Insuficiencia Pancreática Exocrina.</li>
+                                <li><strong>Mucosa:</strong> Enfermedad Celíaca, Crohn.</li>
+                                <li><strong>Transporte:</strong> Obstrucción linfática (linfoma).</li>
+                            </ul>
+                        </li>
+                        <li><strong>Lab Clave:</strong> TP prolongado (Vit K), Elastasa fecal baja (pancreática), Serología celíaca.</li>
+                    </ul>
+                </div>
+            </details>
+
+            <details class="sub-seccion">
+                <summary>E. Síndrome del Intestino Irritable (SII)</summary>
+                <div class="contenido-sub-seccion">
+                    <ul>
+                        <li><strong>Clínica:</strong> Dolor abdominal crónico asociado con alteraciones del hábito evacuatorio. El dolor suele mejorar al evacuar.</li>
+                        <li><strong>Subclasificación:</strong> Escala de Heces de Bristol (SII-C, SII-D, SII-M).</li>
+                        <li><strong>DxD Clave:</strong> Diagnóstico de exclusión. Síntomas nocturnos, fiebre o sangrado descartan SII (obligan a investigar causa orgánica).</li>
+                    </ul>
+                </div>
+            </details>
+
+            <details class="sub-seccion">
+                <summary>F. Patología Biliar y Pancreática</summary>
+                <div class="contenido-sub-seccion">
+                    <h4>Síndromes Vesiculares (Colecistitis/Colangitis):</h4>
+                    <ul>
+                        <li><strong>Cólico Biliar:</strong> Dolor HCD que irradia a escápula.</li>
+                        <li><strong>Colecistitis Aguda:</strong> <strong>Signo de Murphy (+)</strong>, fiebre, leucocitosis.</li>
+                        <li><strong>Colangitis:</strong> Fiebre, Ictericia y Escalofrios (<strong>Tríada de Charcot</strong>).</li>
+                        <li><strong>Lab Clave:</strong> Patrón Colestásico (FA y GGT elevadas, Bili Directa elevada).</li>
+                    </ul>
+                    <h4>Síndromes Pancreáticos (Pancreatitis Aguda):</h4>
+                    <ul>
+                        <li><strong>Clínica:</strong> Dolor epigástrico intenso, en "faja" irradiado al dorso. Vómitos no alivian el dolor.</li>
+                        <li><strong>Signos de Gravedad:</strong> <strong>Cullen</strong> y <strong>Grey Turner</strong>. Signos de IRA.</li>
+                        <li><strong>Lab Clave:</strong> Amilasa y Lipasa elevadas (> 3 veces VN).</li>
+                    </ul>
+                </div>
+            </details>
+
+            <details class="sub-seccion">
+                <summary>G. Síndromes Hepáticos (CRÍTICO)</summary>
+                <div class="contenido-sub-seccion">
+                    <h4>Hepatitis Aguda:</h4>
+                    <ul>
+                        <li><strong>Clínica:</strong> Prodrómica (anorexia, aversión al tabaco) -> Ictérica (ictericia, coluria, acolia).</li>
+                        <li><strong>Semiología:</strong> Hepatomegalia dolorosa.</li>
+                        <li><strong>Lab Clave:</strong> GOT/GPT elevadas (Patrón Citolítico).</li>
+                    </ul>
+                    <h4>Cirrosis e Hipertensión Portal (HTP):</h4>
+                    <ul>
+                        <li><strong>Clínica:</strong> Estigmas de Hepatopatía Crónica (telangiectasias, palma hepática, ginecomastia).</li>
+                        <li><strong>Semiología de HTP:</strong> Ascitis (matidez desplazable), Esplenomegalia, Circulación colateral.</li>
+                        <li><strong>Insuficiencia Hepática:</strong> Ictericia, Encefalopatía (<strong>Asterixis</strong> o flapping), Fetor Hepático.</li>
+                        <li><strong>Lab Clave:</strong> Hipoalbuminemia y TP prolongado (disfunción de síntesis).</li>
+                    </ul>
+                    <h4>Hemorragia Variceal (HDA por HTP):</h4>
+                    <p>Se sospecha en pacientes con estigmas de hepatopatía crónica y HDA. Emergencia con alta mortalidad.</p>
+                </div>
+            </details>
+
+        </div>
+    </details>
+
+    <div class="analogia">
+        <h3>Analogía Semiológica del Diagnóstico Abdominal</h3>
+        <p>El abdomen es como una caja fuerte con múltiples compartimentos.</p>
+        <ul>
+            <li>El <strong>Silencio Abdominal</strong> indica que el sistema de alarma está paralizado (Peritonitis o Íleo Paralítico).</li>
+            <li>El <strong>Signo de Murphy</strong> es un botón de pánico localizado (Colecistitis); el <strong>Abdomen en Tabla</strong> es el bloqueo total (Peritonitis generalizada).</li>
+            <li>La <strong>Melena</strong> es la evidencia procesada (la fuga ocurrió hace tiempo y pasó por el ácido).</li>
+            <li>La <strong>Ictericia</strong> exige saber dónde está el bloqueo: si la vesícula es indolora (<strong>Courvoisier</strong>), es un tumor distal; si es dolorosa (<strong>Murphy</strong>), es una obstrucción inflamatoria proximal.</li>
+        </ul>
+    </div>
+
+</body>
+</html>
